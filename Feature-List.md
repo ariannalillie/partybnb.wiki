@@ -16,7 +16,7 @@ Here is a list of features planned to be implemented for PartyBnB.
  * users can checkin to event spaces they have rented
  * users can rate and review event spaces they have rented 
 
-## Map Feature:
+## Map Feature (bonus):
  * event spaces can be searched by location using Google maps API
  * users can add their location
 
