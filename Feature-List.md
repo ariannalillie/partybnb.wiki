@@ -9,6 +9,10 @@ Here is a list of features planned to be implemented for PartyBnB.
 ## Search:
  * user will be able to search for event spaces by location
 
+## Event Spaces:
+ * users will be able to add event spaces
+ * users will be able to view event spaces
+
 ## Booking:
  * user will be able to book event spaces
 
