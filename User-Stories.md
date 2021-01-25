@@ -41,7 +41,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 ### Questions
 
 * **Will the user enter a username and an email address to signup?**
-The user will enter only an email address to sign up.
+The user will enter a username and email address to sign up.
 
 * **Will we confirm their password during signup?**
 Yes, we will confirm their password during signup.
@@ -117,6 +117,9 @@ Given that I am a **logged in or logged out user**, I would like to search the w
 * **How do I search the website?**
 I click in the search bar on the home page and enter the name of the city that I would like to book a venue in.
 
+* **Will I be able to search by time frame?**
+Not for now.
+
 * **Can I use a fuzzy search?**
 Initially, I will not be able to use a fuzzy search. That might be a bonus feature.
 
@@ -161,10 +164,35 @@ There will be multiple photos of the venue, assuming that the host has uploaded 
 Check in, check out, and number of guests.
 
 ### Acceptance Criteria
-
+1. When I click on a listing on the Listings page, I am taken to a Listing Details page.
+1. The Listing Details page displays multiple photos of the venue displayed in a carousel, assuming that the host has uploaded more than one. There will be a Title, Price (per day), Description, Reviews, Amenities list, and a form to check availability.
+1. When I fill out the Check Availability form, I am given a message *on the same page* that informs me of whether or not the venue is available on those dates. 
 
 ## REVIEWS
 ### Questions
+* **Will users have to have booked the venue in order to leave a review?**
+Yes, users will have to have booked the venue.
+
+* **Will hosts be able to review guests?**
+- Discuss with rest of team
+
+* **What information will be in a Review?**
+A Review will consists of a star rating, a text field, and the user's username. 
+
+* **How will a user leave a review?**
+The 'Review' option only occurs after the event has happened. 
+
+## BOOKINGS
+### Questions
+* **Will users be able to see venues that they have booked in the past?**
+Yes, users will be able to see a list of venues they have booked in the past.
+
+* **What routes will we use for Bookings?**
+The routes will be /bookings/<user id> (to view all bookings) and /bookings/<user id>/<booking id> (to view the specific booking).
+
+* **How will a user view a specific booking?**
+
+
 ### Acceptance Criteria
 
 ## MAP FEATURE
