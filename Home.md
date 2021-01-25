@@ -1,4 +1,4 @@
-# Welcome to the partybnb wiki!
+# Welcome to the partyBnB wiki!
 
 # [Feature List](https://github.com/ariannalillie/partybnb/wiki/Feature-List)
 
