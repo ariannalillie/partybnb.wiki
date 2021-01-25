@@ -3,11 +3,11 @@ Here is a list of features planned to be implemented for PartyBnB.
 
 ## New account creation: 
  * login and guest/demo login
- * Users can sign up, sign in, log out
- * Users can use a demo login to try the site
+ * users can sign up, sign in, log out
+ * users can use a demo login to try the site
 
 ## Search:
- * User will be able to search for event spaces by location
+ * user will be able to search for event spaces by location
 
 ## Reviews:
  * users can checkin to event spaces they have rented
